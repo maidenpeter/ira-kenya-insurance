@@ -234,9 +234,8 @@ The tests check that every class result adds up, that classes add to the market,
 
 ## Why I built this
 
-From 2023 to 2024 I was an actuarial analyst at a Kenyan insurer, working on product and claims analysis for pricing
-decisions and on portfolio, risk and profitability analysis. The question under most of that work is the one this
-repository asks of the whole market: which business makes money, which loses it, and what the price would have to be.
+The question under most pricing work is the one this repository asks of the whole market: which business makes money,
+which loses it, and what the price would have to be.
 
 Inside a company, that question is answered with the company's own data, and the data stays there. IRA's returns let it
 be asked of every insurer at once, in public, where anyone can check the answer. The market's answer is plain: motor
